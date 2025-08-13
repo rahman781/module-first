@@ -1,0 +1,82 @@
+.flage{
+    padding: 0;
+    margin: 0;
+}
+.nav-link{
+    margin: 10px;
+}
+.font{
+    color: green;
+}
+.div{
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 50px;
+}
+.fon{
+    color: darkblue;
+}
+.more{
+    margin: 20px; 
+}
+.h3{
+    margin: 20px;
+}
+.main{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 10px;
+
+}
+.we{
+    text-align: center;
+}
+.logo{
+    text-align: center;
+}
+.pic{
+    display: flex;
+    justify-content: space-around;
+}
+.alt{
+    margin: 50px;
+}
+.back{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: aqua;
+}
+.say{
+    text-align: center;
+    background-color: brown;
+}
+.media{
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.van{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 10px;
+}
+.news{
+    text-align: center;
+}
+.cards{
+    display: flex;
+    justify-content: space-evenly;
+}
+.enter{
+    text-align: center;
+    background-color: aqua;
+}
+.inp{
+    text-align: center;
+}
+.ina{
+    text-align: center;
+    background-color:burlywood;
+    color: chartreuse;
+    margin: 20px;
+}
